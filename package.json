@@ -87,7 +87,7 @@
     "sass": "^1.68.0",
     "storybook": "^10.6.0",
     "unplugin-vue-components": "^0.26.0",
-    "vite": "^8.3.0",
+    "vite": "^8.4.4",
     "vitest": "^5.0.5",
     "vue-eslint-parser": "^10.4.1"
   },
